@@ -159,8 +159,8 @@ PAGES = [
                   'url2': 'https://www.usmint.gov/about/leadership/former-directors'},
   'question': 'Nellie Ross was the first woman governor. What is something you would like to be the first to do?'},
 
- {'date': '1926-12-03', 'lccn': 'sn92073229', 'paper': 'The Chapel Hill Weekly', 'city': 'Chapel Hill', 'state': 'NC', 'family': 'ok',
-  'family_note': '',
+ {'date': '1926-12-03', 'lccn': 'sn92073229', 'paper': 'The Chapel Hill Weekly', 'city': 'Chapel Hill', 'state': 'NC', 'family': 'care',
+  'family_note': 'The left column is about a car crash with injuries. Stick to the spots below.',
   'headlines': [
    {'text': 'Committee Postpones Decision on Stadium Site; Will Meet Monday to Say the Final Word', 'family': True},
    {'text': 'Village Must Have a Better Phone System', 'family': True},
@@ -187,7 +187,7 @@ PAGES = [
    {'spot': 'A photo of the new city commissioner being congratulated, with his wife beside him', 'where': 'top left'},
    {'spot': 'A little clock drawing in the weather box', 'where': 'top left corner'},
    {'spot': 'The words "Home Edition" in a black box', 'where': 'top right'},
-   {'spot': 'A photo headlined "Why Shouldn\'t She Smile?"', 'where': 'middle'}],
+   {'spot': 'A photo headlined "It Must Be \"Fair Weather\" for Them" of a mother with several of her children', 'where': 'left, just below the middle'}],
   'then_vs_now': {'kind': 'change', 'text': 'In 1926 Washington, DC was run by commissioners the President appointed. Since the Home Rule Act of 1973, DC residents elect their own mayor and a 13-member council.',
                   'source': 'Congressional Research Service, IF12577', 'url': 'https://www.congress.gov/crs_external_products/IF/HTML/IF12577.html'},
   'question': 'Back then the people of Washington could not vote for their own city leaders. Why do you think voting for local leaders matters?'},
@@ -202,7 +202,7 @@ PAGES = [
   'spots': [
    {'spot': 'A giant cartoon, "Old Santy Is a Mighty Busy Body", packed with little scenes. Can you find the word "California"?', 'where': 'center'},
    {'spot': 'The size and price: 46 pages, 5 cents', 'where': 'top right'},
-   {'spot': 'A brother and sister taking their first vacation ever, at ages 76 and 77', 'where': 'bottom center'},
+   {'spot': 'A brother and sister taking their first vacation ever, at ages 76 and 77', 'where': 'center, below the cartoon'},
    {'spot': 'Plans for a new million-dollar movie theater', 'where': 'top, third column'}],
   'then_vs_now': {'kind': 'change', 'text': 'The post office story quotes Congressman Lister Hill. He later served in the US Senate, and in 1946 co-sponsored the Hill-Burton Act, which paid for new hospitals across the country.',
                   'source': 'Encyclopedia of Alabama, Hill-Burton Act', 'url': 'https://encyclopediaofalabama.org/article/hill-burton-act/',

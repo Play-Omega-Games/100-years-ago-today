@@ -1099,8 +1099,8 @@
    "loc_title": "The Chapel Hill weekly (Chapel Hill, N.C.), December 3, 1926",
    "rights_ok": true,
    "page_type": "news",
-   "family": "ok",
-   "family_note": "",
+   "family": "care",
+   "family_note": "The left column is about a car crash with injuries. Stick to the spots below.",
    "headlines": [
     {
      "text": "Committee Postpones Decision on Stadium Site; Will Meet Monday to Say the Final Word",
@@ -1250,8 +1250,8 @@
      "where": "top right"
     },
     {
-     "spot": "A photo headlined \"Why Shouldn't She Smile?\"",
-     "where": "middle"
+     "spot": "A photo headlined \"It Must Be \"Fair Weather\" for Them\" of a mother with several of her children",
+     "where": "left, just below the middle"
     }
    ],
    "then_vs_now": {
@@ -1360,7 +1360,7 @@
     },
     {
      "spot": "A brother and sister taking their first vacation ever, at ages 76 and 77",
-     "where": "bottom center"
+     "where": "center, below the cartoon"
     },
     {
      "spot": "Plans for a new million-dollar movie theater",
