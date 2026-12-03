@@ -26,7 +26,7 @@ Kinds: change (then vs now), continuity (still true today), what_next (what happ
 | Tue Nov 30, 1926 | New Britain Herald, New Britain CT | care | change | Gilder Lehrman Center, Yale, Alfred Emanuel Smith: https://macmillan.yale.edu/glc/smith-alfred-emanuel-1873-1944 |
 | Wed Dec 1, 1926 | Imperial Valley Press, El Centro CA | care | continuity | Library of Congress, About Imperial Valley Press: https://www.loc.gov/item/sn92070146/ |
 | Thu Dec 2, 1926 | Daily Kennebec Journal, Augusta ME | care | change | WyoHistory.org, Nellie Ross; US Mint, Former Directors: https://www.wyohistory.org/encyclopedia/nellie-ross |
-| Fri Dec 3, 1926 | The Chapel Hill Weekly, Chapel Hill NC | ok | change | UNC Athletics, Kenan Stadium: https://goheels.com/facilities/kenan-stadium/159 |
+| Fri Dec 3, 1926 | The Chapel Hill Weekly, Chapel Hill NC | care | change | UNC Athletics, Kenan Stadium: https://goheels.com/facilities/kenan-stadium/159 |
 | Sat Dec 4, 1926 | The Washington Times, Washington DC | care | change | Congressional Research Service, IF12577: https://www.congress.gov/crs_external_products/IF/HTML/IF12577.html |
 | Sun Dec 5, 1926 | The Montgomery Advertiser, Montgomery AL | care | change | Encyclopedia of Alabama, Hill-Burton Act: https://encyclopediaofalabama.org/article/hill-burton-act/ |
 | Mon Dec 6, 1926 | The Elkins Inter-Mountain, Elkins WV | care | change | US House History, Art and Archives, The Twentieth Amendment: https://history.house.gov/HistoricalHighlight/Detail/35272 |
@@ -113,3 +113,6 @@ Wording is always "supports practice toward". Not a full curriculum and not accr
 - Nogales rail line (Wikipedia; replaced by FHWA Interstate 19 route data).
 - A second Prohibition repeal fact on Jan 4 (would repeat Nov 27; replaced by EIA coal use).
 - Dec 30 source moved (Nov 24, 2026): the West Virginia Legislature kids' State Symbols page was down all day (TLS errors, 500, 504). The same fact (black bear adopted as state animal by House Concurrent Resolution No. 6 in 1973) is on the West Virginia State Museum Education page, verified 200.
+- Dec 3 family level (Dec 3, 2026): the Chapel Hill Weekly left column is a large auto-crash headline with injuries ("Frank Graham, Going to Game, in Auto Smash"). Rechecked against the page image and the family rule for disaster without gore, so the page is care, with a parent note to stick to the spots. The four family-true headlines are unchanged.
+- Dec 4 spot (Dec 3, 2026): replaced the "Why Shouldn't She Smile?" photo (Mrs. Hall, the murder-trial widow) with the photo headlined "It Must Be "Fair Weather" for Them" (a mother with several of her children), left, just below the middle, verified on the page image.
+- Dec 5 spot 3 (Dec 3, 2026): "where" changed from "bottom center" to "center, below the cartoon", so it is not read as the bottom half (which the parent note says to skip).

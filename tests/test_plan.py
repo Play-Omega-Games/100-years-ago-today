@@ -39,6 +39,13 @@ txt = json.dumps(plan, ensure_ascii=False)
 check('no em or en dashes anywhere in the plan', '\u2014' not in txt and '\u2013' not in txt)
 check('alternates have a level and a note, and no fact or spots when "no"', all(a['family'] in ('no', 'care') and a['family_note'] and (a['family'] != 'no' or (not a['spots'] and a['then_vs_now'] is None)) for a in alts))
 check('alternate dates fall inside the plan', all(days[0]['date'] <= a['date'] <= days[-1]['date'] for a in alts))
+
+d3 = next(d for d in days if d['date']=='1926-12-03' and d['lccn']=='sn92073229')
+d4 = next(d for d in days if d['date']=='1926-12-04')
+d5 = next(d for d in days if d['date']=='1926-12-05')
+check('Dec 3 Chapel Hill Weekly is care, with a parent note about the auto crash', d3['family']=='care' and 'car crash' in d3['family_note'])
+check("Dec 4 family spot is Fair Weather, not the Hall photo", any('Fair Weather' in s['spot'] and s['where']=='left, just below the middle' for s in d4['spots']) and all("Why Shouldn't She Smile?" not in s['spot'] for s in d4['spots']))
+check('Dec 5 vacation spot sits center, below the cartoon', any('brother and sister' in s['spot'].lower() and s['where']=='center, below the cartoon' for s in d5['spots']))
 skills = [os.path.join(ROOT, 'skills', s, 'SKILL.md') for s in ('100-years-ago-today-getting-started', '100-years-ago-today-daily')]
 if all(os.path.exists(p) for p in skills):
     st = ''.join(open(p).read() for p in skills)
